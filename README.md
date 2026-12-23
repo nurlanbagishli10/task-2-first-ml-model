@@ -4,7 +4,24 @@ A small, complete machine-learning workflow: estimate the sale price of a house 
 its description. Regression with scikit-learn, told step by step in
 [`house_price_model.ipynb`](house_price_model.ipynb).
 
+- **What it does:** learns from 2,344 past sales and predicts the price of a house it has not seen.
+- **Who it helps:** anyone who wants a first price estimate, or a worked example of a regression project from raw data
+  to a tested model.
+- **Built with:** Python, scikit-learn, Pandas, Jupyter, Matplotlib.
+
 ## Results
+
+How to read the tables:
+
+| Term | Meaning |
+|---|---|
+| MAE | average miss in dollars; lower is better |
+| RMSE | like MAE, but big misses count more; lower is better |
+| R² | share of the price differences the model explains; 1 is perfect, 0 is no better than guessing the average |
+| Median abs. % error | half of the estimates miss by less than this |
+| Cross-validation | train on four fifths of the training houses, check on the last fifth, repeat five times |
+| Ridge regression | a weighted sum of the features, kept simple on purpose |
+| Gradient boosting | many small decision trees, each correcting the ones before it |
 
 Cross-validation on the 2,344 training houses (5 folds, mean ± standard deviation):
 
@@ -40,6 +57,8 @@ are what hurts with house prices. Ridge was as good as boosting on typical house
 Python 3.12.
 
 ```bash
+git clone https://github.com/nurlanbagishli10/task-2-first-ml-model.git
+cd task-2-first-ml-model
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
