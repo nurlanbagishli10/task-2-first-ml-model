@@ -1,0 +1,80 @@
+feature,mean,std
+Gr Liv Area,14597.5,711.8
+Overall Qual,11785.8,617.0
+Year Built,2936.2,261.0
+Total Bsmt SF,2181.8,217.1
+Year Remod/Add,1863.3,254.0
+Lot Area,1588.5,191.8
+1st Flr SF,1350.5,156.2
+Kitchen Qual,1205.2,239.1
+BsmtFin SF 1,1051.2,184.8
+Garage Cars,976.7,161.6
+Overall Cond,963.5,214.1
+Exter Qual,701.5,120.1
+Neighborhood,655.8,88.5
+Bsmt Qual,567.5,106.2
+Garage Area,551.3,103.0
+Functional,427.7,85.1
+Bsmt Exposure,400.5,67.3
+Bsmt Full Bath,391.5,98.4
+Mas Vnr Area,322.4,47.1
+Garage Yr Blt,277.5,85.9
+Screen Porch,275.0,82.3
+Sale Condition,266.5,91.5
+MS Zoning,247.3,76.7
+Exterior 1st,228.8,57.0
+Lot Frontage,216.3,48.2
+Condition 1,192.2,46.3
+Paved Drive,190.8,93.0
+Sale Type,176.1,31.6
+Full Bath,164.5,95.9
+BsmtFin Type 1,154.9,31.2
+Bedroom AbvGr,153.6,57.7
+Heating QC,144.8,36.1
+Land Contour,138.7,33.3
+Fireplace Qu,118.1,86.2
+Mas Vnr Type,114.1,44.4
+Central Air,96.0,57.8
+Bsmt Unf SF,78.4,95.2
+Lot Config,78.3,27.7
+Yr Sold,66.4,72.3
+Open Porch SF,63.8,13.8
+Alley,62.3,29.3
+Garage Type,59.9,24.1
+Fireplaces,50.2,41.4
+Bsmt Cond,43.3,22.7
+Garage Cond,43.0,29.6
+BsmtFin SF 2,42.2,21.2
+BsmtFin Type 2,37.5,23.8
+Lot Shape,34.7,10.7
+Roof Matl,34.3,17.7
+Bldg Type,34.3,19.4
+MS SubClass,34.1,35.2
+Garage Finish,32.3,32.0
+Exter Cond,31.5,29.1
+2nd Flr SF,24.9,76.9
+Kitchen AbvGr,19.6,13.4
+Low Qual Fin SF,19.4,12.4
+Fence,15.9,19.9
+Exterior 2nd,14.8,12.5
+House Style,14.0,12.0
+Half Bath,9.0,23.6
+Bsmt Half Bath,7.4,8.2
+Garage Qual,6.7,5.8
+Heating,6.3,5.7
+Misc Val,2.2,11.8
+Condition 2,0.0,0.0
+Utilities,0.0,0.0
+Street,0.0,0.0
+Pool QC,0.0,0.0
+Pool Area,0.0,0.0
+Roof Style,-5.4,10.9
+TotRms AbvGrd,-8.3,14.7
+3Ssn Porch,-8.6,5.1
+Electrical,-12.0,7.6
+Misc Feature,-13.0,11.4
+Land Slope,-14.1,12.2
+Foundation,-18.1,25.4
+Wood Deck SF,-20.5,52.5
+Enclosed Porch,-52.6,30.6
+Mo Sold,-135.8,29.6

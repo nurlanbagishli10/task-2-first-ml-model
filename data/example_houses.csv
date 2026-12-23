@@ -1,0 +1,4 @@
+MS SubClass,MS Zoning,Neighborhood,Lot Area,Bldg Type,House Style,Overall Qual,Overall Cond,Year Built,Year Remod/Add,Gr Liv Area,1st Flr SF,2nd Flr SF,Total Bsmt SF,Bsmt Qual,Full Bath,Half Bath,Bedroom AbvGr,Kitchen Qual,TotRms AbvGrd,Central Air,Fireplaces,Garage Type,Garage Cars,Garage Area,Yr Sold,Mo Sold,Sale Condition
+20,RL,NAmes,9500,1Fam,1Story,5,6,1965,1965,1200,1200,0,1100,TA,1,0,3,TA,6,Y,0,Attchd,1,300,2009,6,Normal
+60,RL,NridgHt,11000,1Fam,2Story,8,5,2005,2006,2300,1200,1100,1200,Ex,2,1,4,Gd,8,Y,1,Attchd,3,750,2008,5,Normal
+30,RM,OldTown,6000,1Fam,1Story,4,5,1920,1950,850,850,0,700,Fa,1,0,2,Fa,5,N,0,NA,0,0,2007,7,Normal

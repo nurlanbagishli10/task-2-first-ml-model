@@ -1,0 +1,6 @@
+row,Neighborhood,Gr Liv Area,Overall Qual,Overall Cond,Year Built,Sale Condition,actual,predicted,error
+2445,NoRidge,3627,10,5,1995,Normal,625000,491241,-133759
+2737,Edwards,3672,6,8,1935,Normal,415000,302560,-112440
+1559,Crawfor,1652,8,5,2008,Partial,392500,294190,-98310
+1696,NridgHt,1973,8,5,2006,Partial,395000,298640,-96360
+2332,StoneBr,2868,9,5,2005,Partial,556581,465928,-90653
